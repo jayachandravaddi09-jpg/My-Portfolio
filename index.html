@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jayachandra Vaddi — Python Full Stack Developer &amp; AI/ML Engineer</title>
+    <meta
+      name="description"
+      content="Personal portfolio website of Jayachandra Vaddi — Python Full Stack Developer and AI/ML Engineer."
+    />
+    <meta property="og:title" content="Jayachandra Vaddi — Portfolio" />
+    <meta
+      property="og:description"
+      content="Personal portfolio website of Jayachandra Vaddi — Python Full Stack Developer and AI/ML Engineer."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <script defer src="./script.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#home">Skip to main content</a>
+
+    <!-- Fixed Top Navigation Bar -->
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="#home" class="brand-logo" aria-label="Jayachandra Vaddi Home">
+          JAYACHANDRA
+        </a>
+
+        <nav class="nav-desktop" aria-label="Primary Navigation">
+          <a href="#home" class="nav-link active" data-section="home">Home</a>
+          <a href="#services" class="nav-link" data-section="services">Services</a>
+          <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+          <a href="#education" class="nav-link" data-section="education">Education</a>
+          <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+          <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+        </nav>
+
+        <div class="header-controls">
+          <button
+            type="button"
+            class="theme-toggle"
+            id="theme-toggle"
+            aria-label="Switch to light mode"
+            aria-pressed="false"
+            title="Toggle Light / Dark Mode"
+          >
+            <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+            <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+            </svg>
+            <span class="theme-toggle-label" id="theme-toggle-label">Light</span>
+          </button>
+
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+          >
+            <span class="menu-bar"></span>
+            <span class="menu-bar"></span>
+            <span class="menu-bar"></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <nav class="nav-mobile" id="mobile-nav" aria-label="Mobile Navigation" hidden>
+        <a href="#home" class="mobile-nav-link active" data-section="home">Home</a>
+        <a href="#services" class="mobile-nav-link" data-section="services">Services</a>
+        <a href="#skills" class="mobile-nav-link" data-section="skills">Skills</a>
+        <a href="#education" class="mobile-nav-link" data-section="education">Education</a>
+        <a href="#experience" class="mobile-nav-link" data-section="experience">Experience</a>
+        <a href="#contact" class="mobile-nav-link" data-section="contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero-section" id="home">
+        <div class="container hero-grid">
+          <div class="hero-visual reveal-item">
+            <div class="portrait-frame" id="portrait-frame">
+              <div class="portrait-glow" aria-hidden="true"></div>
+              <div class="portrait-circle" aria-hidden="true"></div>
+              <img
+                src="./assets/jayachandra.jpg"
+                alt="Jayachandra Vaddi"
+                class="hero-photo"
+                id="hero-photo"
+              />
+              <!-- Graceful vector silhouette fallback when jayachandra.jpg is not present -->
+              <div class="portrait-fallback" id="portrait-fallback" aria-hidden="true" hidden>
+                <svg viewBox="0 0 320 380" fill="none" xmlns="http://www.w3.org/2000/svg" class="silhouette-svg">
+                  <circle cx="160" cy="118" r="56" fill="#0d0d10" />
+                  <path
+                    d="M52 356C52 278.68 100.35 224 160 224C219.65 224 268 278.68 268 356V380H52V356Z"
+                    fill="#0d0d10"
+                  />
+                  <path
+                    d="M116 98C121 68 144 54 166 56C191 58 212 76 213 105C204 89 188 80 164 81C141 82 126 91 116 98Z"
+                    fill="#18181d"
+                  />
+                </svg>
+                <span class="fallback-monogram">JV</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-content reveal-item">
+            <h1 class="hero-title">
+              Hi, It's <span class="accent-text">Jayachandra Vaddi</span>
+            </h1>
+
+            <p class="hero-typing-line" aria-live="polite">
+              <span id="typing-prefix">I'm a</span>
+              <span class="accent-text typing-role" id="typing-role">Python Full Stack Developer</span>
+              <span class="typing-cursor" aria-hidden="true"></span>
+            </p>
+
+            <p class="hero-description">
+              I'm an M.Sc. Computer Science graduate passionate about Artificial Intelligence, Machine Learning, Generative AI, and Full Stack Development. I enjoy building intelligent applications and solving real-world problems through technology.
+            </p>
+
+            <div class="social-row" aria-label="Social Links">
+              <a
+                href="https://github.com/jayachandravaddi09-jpg"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-circle"
+                aria-label="GitHub Profile"
+                title="GitHub"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"
+                  />
+                </svg>
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/vaddi-jayachandra-0440a32a7"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-circle"
+                aria-label="LinkedIn Profile"
+                title="LinkedIn"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"
+                  />
+                </svg>
+              </a>
+
+              <a
+                href="mailto:jayachandravaddi09@gmail.com"
+                class="social-circle"
+                aria-label="Send Email to Jayachandra Vaddi"
+                title="Email"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <path d="m3 7 9 6 9-6" />
+                </svg>
+              </a>
+            </div>
+
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">Explore My Work</a>
+              <a
+                href="./assets/resume.pdf"
+                download="Jayachandra_Vaddi_Resume.pdf"
+                class="btn btn-resume resume-download-link"
+              >
+                <span class="resume-icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                    <polyline points="7 10 12 15 17 10" />
+                    <line x1="12" y1="15" x2="12" y2="3" />
+                  </svg>
+                </span>
+                <span class="resume-btn-label">Download Resume</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Summary Section -->
+      <section class="section section-alt" id="about">
+        <div class="container">
+          <div class="section-header reveal-item">
+            <h2 class="section-title">About <span class="accent-text">Me</span></h2>
+            <p class="section-subtitle">
+              Professional summary and background grounded in full stack engineering, machine learning, and generative AI.
+            </p>
+          </div>
+
+          <div class="about-grid">
+            <article class="about-summary-card reveal-item">
+              <h3 class="card-title">Professional Summary</h3>
+              <p class="card-text">
+                M.Sc. Computer Science graduate skilled in full stack development and Generative AI, with an AI internship at Corizo Edutech building LLM-based chatbots and RAG pipelines from prompt design through backend integration.
+              </p>
+              <p class="card-text about-paragraph-gap">
+                Built an AI Code Review Assistant using React.js, Node.js, Express.js, and the Google Gemini API, plus machine learning systems for Spotify song recommendation (32,833 tracks) and cardiovascular disease prediction (70,000 patient records) using Scikit-learn, Pandas, and NumPy.
+              </p>
+            </article>
+
+            <aside class="about-facts-card reveal-item" aria-label="Profile Snapshot">
+              <h3 class="card-title">Profile Snapshot</h3>
+              <dl class="about-facts-list">
+                <div class="about-fact-row">
+                  <dt class="about-fact-label">Degree</dt>
+                  <dd class="about-fact-value">M.Sc. Computer Science (2024 – 2026)</dd>
+                </div>
+                <div class="about-fact-row">
+                  <dt class="about-fact-label">University</dt>
+                  <dd class="about-fact-value">Sri Krishnadevaraya University</dd>
+                </div>
+                <div class="about-fact-row">
+                  <dt class="about-fact-label">Internship</dt>
+                  <dd class="about-fact-value">AI Intern · Corizo Edutech</dd>
+                </div>
+                <div class="about-fact-row">
+                  <dt class="about-fact-label">Location</dt>
+                  <dd class="about-fact-value">Penukonda, Andhra Pradesh, India</dd>
+                </div>
+                <div class="about-fact-row">
+                  <dt class="about-fact-label">Languages</dt>
+                  <dd class="about-fact-value">English · Telugu · Kannada</dd>
+                </div>
+              </dl>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section class="section" id="services">
+        <div class="container">
+          <div class="section-header reveal-item">
+            <h2 class="section-title">My <span class="accent-text">Services</span></h2>
+            <p class="section-subtitle">
+              End-to-end engineering across web platforms, applied machine learning, and generative AI pipelines.
+            </p>
+          </div>
+
+          <div class="services-grid">
+            <article class="service-card reveal-item">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <polyline points="16 18 22 12 16 6" />
+                  <polyline points="8 6 2 12 8 18" />
+                  <line x1="14" y1="4" x2="10" y2="20" />
+                </svg>
+              </div>
+              <h3 class="card-title">Full Stack Development</h3>
+              <p class="card-text">
+                Building responsive web interfaces and modular REST API backends using React.js, HTML5, CSS3, Node.js, Express.js, and Django with clean route–controller–service architecture.
+              </p>
+            </article>
+
+            <article class="service-card reveal-item">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="12" r="3" />
+                  <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" />
+                </svg>
+              </div>
+              <h3 class="card-title">Artificial Intelligence</h3>
+              <p class="card-text">
+                Designing and integrating intelligent workflows into production applications, bridging user queries, structured reasoning pipelines, and reliable backend execution.
+              </p>
+            </article>
+
+            <article class="service-card reveal-item">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M3 3v18h18" />
+                  <path d="m7 14 4-4 4 3 5-6" />
+                </svg>
+              </div>
+              <h3 class="card-title">Machine Learning</h3>
+              <p class="card-text">
+                Developing supervised and unsupervised ML systems using Scikit-learn, Pandas, and NumPy—covering data preprocessing, feature engineering, clustering, and model evaluation.
+              </p>
+            </article>
+
+            <article class="service-card reveal-item">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                  <path d="M8 9h8M8 13h5" />
+                </svg>
+              </div>
+              <h3 class="card-title">Generative AI</h3>
+              <p class="card-text">
+                Creating LLM-based chatbots, RAG pipelines, prompt templates, and retrieval-tuned applications powered by the Google Gemini API for accurate, context-aware responses.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section class="section section-alt" id="skills">
+        <div class="container">
+          <div class="section-header reveal-item">
+            <h2 class="section-title">Technical <span class="accent-text">Skills</span></h2>
+            <p class="section-subtitle">
+              Core languages, frameworks, AI/ML libraries, and engineering tools from hands-on academic and internship work.
+            </p>
+          </div>
+
+          <div class="skills-filter-bar reveal-item" role="tablist" aria-label="Filter skills by category">
+            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
+              All Categories
+            </button>
+            <button type="button" class="filter-btn" data-filter="programming" role="tab" aria-selected="false">
+              Programming
+            </button>
+            <button type="button" class="filter-btn" data-filter="frontend" role="tab" aria-selected="false">
+              Frontend
+            </button>
+            <button type="button" class="filter-btn" data-filter="backend" role="tab" aria-selected="false">
+              Backend
+            </button>
+            <button type="button" class="filter-btn" data-filter="genai" role="tab" aria-selected="false">
+              Generative AI
+            </button>
+            <button type="button" class="filter-btn" data-filter="ml" role="tab" aria-selected="false">
+              Machine Learning
+            </button>
+            <button type="button" class="filter-btn" data-filter="tools" role="tab" aria-selected="false">
+              Tools
+            </button>
+          </div>
+
+          <div class="skills-grid" id="skills-grid">
+            <article class="skill-category-card reveal-item" data-category="programming">
+              <div class="skill-category-head">
+                <h3 class="skill-category-title">Programming</h3>
+                <span class="skill-count">3 Core</span>
+              </div>
+              <ul class="skill-items">
+                <li class="skill-item">Python</li>
+                <li class="skill-item">JavaScript</li>
+                <li class="skill-item">SQL</li>
+              </ul>
+            </article>
+
+            <article class="skill-category-card reveal-item" data-category="frontend">
+              <div class="skill-category-head">
+                <h3 class="skill-category-title">Frontend</h3>
+                <span class="skill-count">3 Core</span>
+              </div>
+              <ul class="skill-items">
+                <li class="skill-item">HTML5</li>
+                <li class="skill-item">CSS3</li>
+                <li class="skill-item">React.js</li>
+              </ul>
+            </article>
+
+            <article class="skill-category-card reveal-item" data-category="backend">
+              <div class="skill-category-head">
+                <h3 class="skill-category-title">Backend</h3>
+                <span class="skill-count">5 Core</span>
+              </div>
+              <ul class="skill-items">
+                <li class="skill-item">Node.js</li>
+                <li class="skill-item">Express.js</li>
+                <li class="skill-item">Django</li>
+                <li class="skill-item">REST APIs</li>
+                <li class="skill-item">MVC / Route-Controller-Service</li>
+              </ul>
+            </article>
+
+            <article class="skill-category-card reveal-item" data-category="genai">
+              <div class="skill-category-head">
+                <h3 class="skill-category-title">Generative AI</h3>
+                <span class="skill-count">6 Core</span>
+              </div>
+              <ul class="skill-items">
+                <li class="skill-item">LLMs</li>
+                <li class="skill-item">RAG Pipelines</li>
+                <li class="skill-item">Prompt Engineering</li>
+                <li class="skill-item">Google Gemini API</li>
+                <li class="skill-item">AI Chatbots</li>
+                <li class="skill-item">Retrieval Tuning</li>
+              </ul>
+            </article>
+
+            <article class="skill-category-card reveal-item" data-category="ml">
+              <div class="skill-category-head">
+                <h3 class="skill-category-title">Machine Learning</h3>
+                <span class="skill-count">12 Core</span>
+              </div>
+              <ul class="skill-items">
+                <li class="skill-item">Scikit-learn</li>
+                <li class="skill-item">Pandas</li>
+                <li class="skill-item">NumPy</li>
+                <li class="skill-item">K-Means</li>
+                <li class="skill-item">Cosine Similarity</li>
+                <li class="skill-item">Random Forest</li>
+                <li class="skill-item">Logistic Regression</li>
+                <li class="skill-item">KNN</li>
+                <li class="skill-item">SVM</li>
+                <li class="skill-item">Decision Tree</li>
+                <li class="skill-item">Data Preprocessing</li>
+                <li class="skill-item">Feature Engineering</li>
+              </ul>
+            </article>
+
+            <article class="skill-category-card reveal-item" data-category="tools">
+              <div class="skill-category-head">
+                <h3 class="skill-category-title">Tools</h3>
+                <span class="skill-count">4 Core</span>
+              </div>
+              <ul class="skill-items">
+                <li class="skill-item">Git</li>
+                <li class="skill-item">GitHub</li>
+                <li class="skill-item">Jupyter Notebook</li>
+                <li class="skill-item">VS Code</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education Section -->
+      <section class="section" id="education">
+        <div class="container">
+          <div class="section-header reveal-item">
+            <h2 class="section-title">My <span class="accent-text">Education</span></h2>
+            <p class="section-subtitle">Academic foundation in Computer Science and Software Systems.</p>
+          </div>
+
+          <div class="timeline">
+            <div class="timeline-item reveal-item">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="timeline-card">
+                <div class="timeline-meta">
+                  <span class="timeline-date">2024 – 2026</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span class="timeline-location">Anantapuramu, Andhra Pradesh, India</span>
+                </div>
+                <h3 class="card-title">M.Sc. Computer Science</h3>
+                <p class="timeline-org">Sri Krishnadevaraya University</p>
+                <p class="card-text">
+                  Postgraduate specialization in Computer Science focusing on Artificial Intelligence, Machine Learning, algorithms, database systems, and full stack software engineering.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience Section -->
+      <section class="section section-alt" id="experience">
+        <div class="container">
+          <div class="section-header reveal-item">
+            <h2 class="section-title">Work <span class="accent-text">Experience</span></h2>
+            <p class="section-subtitle">Applied AI engineering and full-lifecycle pipeline integration.</p>
+          </div>
+
+          <div class="timeline">
+            <div class="timeline-item reveal-item">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="timeline-card">
+                <div class="timeline-meta">
+                  <span class="timeline-date">June 2026 – September 2026</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span class="timeline-location">Corizo Edutech</span>
+                </div>
+                <h3 class="card-title">Artificial Intelligence Intern</h3>
+                <p class="timeline-org">Corizo Edutech</p>
+                <ul class="bullet-list">
+                  <li>Built LLM-based chatbots and RAG pipelines, covering prompt design through backend integration.</li>
+                  <li>Collaborated with the engineering team to integrate the AI pipeline with a backend and tested it against real user queries.</li>
+                  <li>Designed prompt templates and tuned retrieval logic to reduce irrelevant outputs and improve answer quality.</li>
+                  <li>Delivered two projects: Cardiovascular Disease Prediction (minor) and Spotify Song Recommendation (major).</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-header reveal-item">
+            <h2 class="section-title">Featured <span class="accent-text">Projects</span></h2>
+            <p class="section-subtitle">
+              Production-oriented full stack AI and machine learning systems built with clean, modular engineering.
+            </p>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project-card reveal-item">
+              <div class="project-top">
+                <p class="project-meta">Full Stack AI Application</p>
+                <h3 class="card-title">AI Code Review Assistant</h3>
+                <p class="project-stack">
+                  React.js · Node.js · Express.js · Google Gemini API · Markdown
+                </p>
+              </div>
+              <ul class="bullet-list">
+                <li>Built a full stack AI application that analyzes submitted code and returns actionable feedback using the Google Gemini API.</li>
+                <li>Developed an in-browser code submission interface with Markdown-rendered AI reviews highlighting code quality issues, bugs, and improvements.</li>
+                <li>Implemented a scalable route–controller–service architecture to keep backend logic modular, maintainable, and easy to extend.</li>
+              </ul>
+              <div class="project-footer">
+                <button
+                  type="button"
+                  class="project-detail-btn"
+                  data-project="code-review"
+                >
+                  View Architecture &amp; Highlights
+                </button>
+                <a
+                  href="https://github.com/jayachandravaddi09-jpg?tab=repositories"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-github-link"
+                  aria-label="View AI Code Review Assistant on GitHub"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"
+                    />
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card reveal-item">
+              <div class="project-top">
+                <p class="project-meta">Unsupervised Machine Learning · 32,833 Tracks</p>
+                <h3 class="card-title">Spotify Song Recommendation System</h3>
+                <p class="project-stack">
+                  Python · Pandas · NumPy · Scikit-learn · K-Means · Cosine Similarity
+                </p>
+              </div>
+              <ul class="bullet-list">
+                <li>Developed a machine learning recommendation system that suggests similar songs from audio features such as danceability, energy, and tempo.</li>
+                <li>Processed and analyzed 32,833 Spotify tracks to identify patterns and group songs with similar musical characteristics.</li>
+                <li>Implemented K-Means clustering and cosine similarity to generate relevant song recommendations.</li>
+              </ul>
+              <div class="project-footer">
+                <button
+                  type="button"
+                  class="project-detail-btn"
+                  data-project="spotify"
+                >
+                  View Architecture &amp; Highlights
+                </button>
+                <a
+                  href="https://github.com/jayachandravaddi09-jpg?tab=repositories"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-github-link"
+                  aria-label="View Spotify Song Recommendation System on GitHub"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"
+                    />
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card reveal-item">
+              <div class="project-top">
+                <p class="project-meta">Supervised Classification · 70,000 Records</p>
+                <h3 class="card-title">Cardiovascular Disease Prediction</h3>
+                <p class="project-stack">
+                  Python · Scikit-learn · Pandas · NumPy · Random Forest
+                </p>
+              </div>
+              <ul class="bullet-list">
+                <li>Developed a machine learning model to predict cardiovascular disease risk from patient health and lifestyle data.</li>
+                <li>Cleaned and prepared a dataset of 70,000 patient records, handling data quality issues and engineering features for model training.</li>
+                <li>Trained and compared Logistic Regression, KNN, Decision Tree, Random Forest, and SVM models, achieving 73.35% test accuracy with Random Forest.</li>
+              </ul>
+              <div class="project-footer">
+                <button
+                  type="button"
+                  class="project-detail-btn"
+                  data-project="cardio"
+                >
+                  View Architecture &amp; Highlights
+                </button>
+                <a
+                  href="https://github.com/jayachandravaddi09-jpg?tab=repositories"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-github-link"
+                  aria-label="View Cardiovascular Disease Prediction on GitHub"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"
+                    />
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Certificates Section -->
+      <section class="section section-alt" id="certificates">
+        <div class="container">
+          <div class="section-header reveal-item">
+            <h2 class="section-title">Verified <span class="accent-text">Certificates</span></h2>
+            <p class="section-subtitle">Formal internship certification and applied AI project delivery.</p>
+          </div>
+
+          <article class="certificate-card reveal-item">
+            <div class="certificate-emblem" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="12" cy="8" r="6" />
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+              </svg>
+            </div>
+            <div class="certificate-body">
+              <div class="timeline-meta">
+                <span class="timeline-date">Corizo Edutech</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span class="timeline-location">June 2026 – September 2026</span>
+              </div>
+              <h3 class="card-title">Artificial Intelligence Internship Certificate – Corizo Edutech</h3>
+              <ul class="bullet-list">
+                <li>Gained hands-on experience building LLM-based chatbots and RAG pipelines, applying prompt design and retrieval tuning to improve answer quality and reduce irrelevant outputs.</li>
+                <li>Applied this training to the Spotify Song Recommendation System and Cardiovascular Disease Prediction projects, delivered during the internship.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="section-header reveal-item">
+            <h2 class="section-title">Get In <span class="accent-text">Touch</span></h2>
+            <p class="section-subtitle">
+              Open to AI/ML Engineering, Generative AI, and Python Full Stack Developer opportunities.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-info reveal-item">
+              <h3 class="contact-heading">Contact Details</h3>
+              <p class="contact-lead">
+                Reach out directly via email, phone, or connect on LinkedIn and GitHub.
+              </p>
+
+              <div class="contact-list">
+                <div class="contact-row">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                      <rect x="3" y="5" width="18" height="14" rx="2" />
+                      <path d="m3 7 9 6 9-6" />
+                    </svg>
+                  </span>
+                  <div class="contact-row-content">
+                    <span class="contact-label">Email</span>
+                    <a href="mailto:jayachandravaddi09@gmail.com" class="contact-value">
+                      jayachandravaddi09@gmail.com
+                    </a>
+                  </div>
+                  <button
+                    type="button"
+                    class="copy-btn"
+                    data-copy="jayachandravaddi09@gmail.com"
+                    aria-label="Copy email address"
+                  >
+                    Copy
+                  </button>
+                </div>
+
+                <div class="contact-row">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                    </svg>
+                  </span>
+                  <div class="contact-row-content">
+                    <span class="contact-label">Phone</span>
+                    <a href="tel:+919347964523" class="contact-value">+91 9347964523</a>
+                  </div>
+                  <button
+                    type="button"
+                    class="copy-btn"
+                    data-copy="+91 9347964523"
+                    aria-label="Copy phone number"
+                  >
+                    Copy
+                  </button>
+                </div>
+
+                <div class="contact-row">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                      <circle cx="12" cy="10" r="3" />
+                    </svg>
+                  </span>
+                  <div class="contact-row-content">
+                    <span class="contact-label">Location</span>
+                    <span class="contact-value">Penukonda, Andhra Pradesh, India</span>
+                  </div>
+                </div>
+
+                <div class="contact-row">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+                    </svg>
+                  </span>
+                  <div class="contact-row-content">
+                    <span class="contact-label">LinkedIn</span>
+                    <a
+                      href="https://www.linkedin.com/in/vaddi-jayachandra-0440a32a7"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="contact-value"
+                    >
+                      linkedin.com/in/jayachandra-vaddi
+                    </a>
+                  </div>
+                </div>
+
+                <div class="contact-row">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                    </svg>
+                  </span>
+                  <div class="contact-row-content">
+                    <span class="contact-label">GitHub</span>
+                    <a
+                      href="https://github.com/jayachandravaddi09-jpg"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="contact-value"
+                    >
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <form class="contact-form reveal-item" id="contact-form" novalidate>
+              <div class="form-row-two">
+                <div class="form-group">
+                  <label for="contact-name" class="form-label">Name</label>
+                  <input
+                    type="text"
+                    id="contact-name"
+                    name="name"
+                    class="form-input"
+                    placeholder="Your full name"
+                    autocomplete="name"
+                    required
+                  />
+                  <span class="field-error" id="error-name" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-email" class="form-label">Email</label>
+                  <input
+                    type="email"
+                    id="contact-email"
+                    name="email"
+                    class="form-input"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                  />
+                  <span class="field-error" id="error-email" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject" class="form-label">Subject</label>
+                <input
+                  type="text"
+                  id="contact-subject"
+                  name="subject"
+                  class="form-input"
+                  placeholder="Project inquiry or role opportunity"
+                  required
+                />
+                <span class="field-error" id="error-subject" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message" class="form-label">Message</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="5"
+                  class="form-input form-textarea"
+                  placeholder="Write your message here..."
+                  required
+                ></textarea>
+                <span class="field-error" id="error-message" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+
+              <div class="form-status" id="form-status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Project Details Modal -->
+    <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <div>
+            <p class="modal-kicker" id="modal-kicker"></p>
+            <h3 class="modal-title" id="modal-title"></h3>
+          </div>
+          <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">
+            &times;
+          </button>
+        </div>
+        <p class="modal-stack" id="modal-stack"></p>
+        <p class="modal-summary" id="modal-summary"></p>
+        <ul class="bullet-list modal-highlights" id="modal-highlights"></ul>
+        <div class="modal-footer">
+          <a
+            href="https://github.com/jayachandravaddi09-jpg?tab=repositories"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="project-github-link"
+            id="modal-github-link"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"
+              />
+            </svg>
+            <span>View on GitHub</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-credit">Designed &amp; Developed by Jayachandra Vaddi</p>
+
+        <div class="footer-right">
+          <div class="footer-socials" aria-label="Footer Social Links">
+            <a
+              href="https://github.com/jayachandravaddi09-jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="footer-link"
+              aria-label="GitHub"
+            >
+              GitHub
+            </a>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <a
+              href="https://www.linkedin.com/in/vaddi-jayachandra-0440a32a7"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="footer-link"
+              aria-label="LinkedIn"
+            >
+              LinkedIn
+            </a>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <a href="mailto:jayachandravaddi09@gmail.com" class="footer-link" aria-label="Email">
+              Email
+            </a>
+          </div>
+
+          <button
+            type="button"
+            class="back-to-top"
+            id="back-to-top"
+            aria-label="Back to top"
+            title="Back to top"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path d="m18 15-6-6-6 6" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
